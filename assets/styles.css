@@ -1,0 +1,42 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.hero_noback {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.skill-card {
+    transition: transform .2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.vh_window {
+    height: 100vh;
+}
